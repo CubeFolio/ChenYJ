@@ -1,0 +1,15 @@
+{
+  "slug": "ChenYJ",
+  "name": "陈奕锦",
+  "englishName": "ChenYJ",
+  "wcaId": "2025CHEY24",
+  "ccsId": "8700000000000002383",
+  "ccaId": "12996",
+  "oneId": "22029",
+  "knownCcsCompetitionIds": [
+    "8710100000000000306",
+    "8710100000000000216"
+  ],
+  "curatedFile": null,
+  "output": "./public/results.json"
+}
