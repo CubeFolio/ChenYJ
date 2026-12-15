@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-15T07:37:08.108Z",
+  "checkedAt": "2026-12-15T10:14:03.201Z",
   "profile": {
     "name": "陈奕锦",
     "englishName": "ChenYJ",
@@ -2112,7 +2112,7 @@
   },
   "cca": {
     "status": "published",
-    "lastCheckMode": "bootstrap-full",
+    "lastCheckMode": "event-day-roster-hit",
     "competitions": [
       {
         "id": "194",
