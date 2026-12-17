@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-16T14:22:32.390Z",
+  "checkedAt": "2026-12-17T14:21:06.243Z",
   "profile": {
     "name": "陈奕锦",
     "englishName": "ChenYJ",
@@ -2127,8 +2127,8 @@
         "name": "2026CCA大雪智能魔方赛",
         "date": "2026-12-05",
         "endDate": "2026-12-06",
-        "compStatus": 3,
-        "finalized": false
+        "compStatus": 4,
+        "finalized": true
       },
       {
         "id": "190",
@@ -2335,7 +2335,7 @@
         }
       ]
     },
-    "message": "已归档 11 场共 41 条 CCA 记录（9 场已定稿走缓存；每月首日拉赛程，赛事当日按名单抓取）。"
+    "message": "已归档 11 场共 41 条 CCA 记录（10 场已定稿走缓存；每月首日拉赛程，赛事当日按名单抓取）。"
   },
   "onecube": {
     "status": "published",
