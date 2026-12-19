@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-18T14:20:48.473Z",
+  "checkedAt": "2026-12-19T14:03:13.003Z",
   "profile": {
     "name": "陈奕锦",
     "englishName": "ChenYJ",
@@ -11,6 +11,39 @@
     "wcaProfile": "https://www.worldcubeassociation.org/persons/2025CHEY24"
   },
   "records": [
+    {
+      "id": "cca-v1-225-1003-r1",
+      "source": "CCA",
+      "platform": "中国魔方官网",
+      "competition": "2026CCA冬至智能魔方赛",
+      "city": "线上",
+      "country": "CN",
+      "date": "2026-12-19",
+      "event": "smart333",
+      "eventName": "智能三阶",
+      "round": "初赛",
+      "format": "Ao5",
+      "attempts": [
+        881,
+        1397,
+        918,
+        944,
+        1021
+      ],
+      "best": 881,
+      "average": 961,
+      "position": 72,
+      "totalCompetitors": 454,
+      "groupRanks": [
+        {
+          "group": "U8组",
+          "rank": 19,
+          "total": 98
+        }
+      ],
+      "medals": [],
+      "official": "https://www.cubingsport.com/comps/grades?id=225"
+    },
     {
       "id": "cca-v1-194-8-r2",
       "source": "CCA",
@@ -2115,12 +2148,20 @@
     "lastCheckMode": "event-day-roster-hit",
     "competitions": [
       {
+        "id": "225",
+        "name": "2026CCA冬至智能魔方赛",
+        "date": "2026-12-19",
+        "endDate": "2026-12-20",
+        "compStatus": 3,
+        "finalized": false
+      },
+      {
         "id": "194",
         "name": "2026CCA江西冬季魔方赛",
         "date": "2026-12-13",
         "endDate": "2026-12-13",
-        "compStatus": 3,
-        "finalized": false
+        "compStatus": 4,
+        "finalized": true
       },
       {
         "id": "214",
@@ -2335,7 +2376,7 @@
         }
       ]
     },
-    "message": "已归档 11 场共 41 条 CCA 记录（10 场已定稿走缓存；每月首日拉赛程，赛事当日按名单抓取）。"
+    "message": "已归档 12 场共 42 条 CCA 记录（11 场已定稿走缓存；每月首日拉赛程，赛事当日按名单抓取）。"
   },
   "onecube": {
     "status": "published",
