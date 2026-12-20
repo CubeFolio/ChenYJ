@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-19T14:03:13.003Z",
+  "checkedAt": "2026-12-20T14:24:33.389Z",
   "profile": {
     "name": "陈奕锦",
     "englishName": "ChenYJ",
@@ -32,13 +32,13 @@
       ],
       "best": 881,
       "average": 961,
-      "position": 72,
-      "totalCompetitors": 454,
+      "position": 73,
+      "totalCompetitors": 461,
       "groupRanks": [
         {
           "group": "U8组",
-          "rank": 19,
-          "total": 98
+          "rank": 20,
+          "total": 100
         }
       ],
       "medals": [],
