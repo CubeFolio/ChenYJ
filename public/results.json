@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-25T14:18:17.091Z",
+  "checkedAt": "2026-12-26T14:06:34.070Z",
   "profile": {
     "name": "陈奕锦",
     "englishName": "ChenYJ",
@@ -11,6 +11,231 @@
     "wcaProfile": "https://www.worldcubeassociation.org/persons/2025CHEY24"
   },
   "records": [
+    {
+      "id": "cca-v1-230-9-r1",
+      "source": "CCA",
+      "platform": "中国魔方官网",
+      "competition": "2026CCA合肥冬季魔方赛",
+      "city": "合肥",
+      "country": "CN",
+      "date": "2026-12-26",
+      "event": "skewb",
+      "eventName": "斜转",
+      "round": "决赛",
+      "format": "Ao5",
+      "attempts": [
+        671,
+        521,
+        530,
+        519,
+        433
+      ],
+      "best": 433,
+      "average": 523,
+      "position": 1,
+      "totalCompetitors": 10,
+      "medals": [
+        {
+          "scope": "open",
+          "group": "公开组",
+          "rank": 1,
+          "basis": "决赛"
+        }
+      ],
+      "official": "https://www.cubingsport.com/comps/grades?id=230"
+    },
+    {
+      "id": "cca-v1-230-8-r1",
+      "source": "CCA",
+      "platform": "中国魔方官网",
+      "competition": "2026CCA合肥冬季魔方赛",
+      "city": "合肥",
+      "country": "CN",
+      "date": "2026-12-26",
+      "event": "pyram",
+      "eventName": "金字塔",
+      "round": "决赛",
+      "format": "Ao5",
+      "attempts": [
+        488,
+        759,
+        226,
+        435,
+        524
+      ],
+      "best": 226,
+      "average": 482,
+      "position": 1,
+      "totalCompetitors": 31,
+      "groupRanks": [
+        {
+          "group": "U8组",
+          "rank": 1,
+          "total": 12
+        }
+      ],
+      "medals": [
+        {
+          "scope": "open",
+          "group": "公开组",
+          "rank": 1,
+          "basis": "决赛"
+        },
+        {
+          "scope": "group",
+          "group": "U8组",
+          "rank": 1,
+          "basis": "决赛"
+        }
+      ],
+      "official": "https://www.cubingsport.com/comps/grades?id=230"
+    },
+    {
+      "id": "cca-v1-230-3-r2",
+      "source": "CCA",
+      "platform": "中国魔方官网",
+      "competition": "2026CCA合肥冬季魔方赛",
+      "city": "合肥",
+      "country": "CN",
+      "date": "2026-12-26",
+      "event": "333",
+      "eventName": "三阶",
+      "round": "决赛",
+      "format": "Ao5",
+      "attempts": [
+        1123,
+        1089,
+        796,
+        877,
+        1085
+      ],
+      "best": 796,
+      "average": 1017,
+      "position": 6,
+      "totalCompetitors": 25,
+      "medals": [],
+      "singleMark": "CR",
+      "official": "https://www.cubingsport.com/comps/grades?id=230"
+    },
+    {
+      "id": "cca-v1-230-3-r1",
+      "source": "CCA",
+      "platform": "中国魔方官网",
+      "competition": "2026CCA合肥冬季魔方赛",
+      "city": "合肥",
+      "country": "CN",
+      "date": "2026-12-26",
+      "event": "333",
+      "eventName": "三阶",
+      "round": "初赛",
+      "format": "Ao5",
+      "attempts": [
+        1020,
+        1138,
+        992,
+        910,
+        977
+      ],
+      "best": 910,
+      "average": 996,
+      "position": 4,
+      "totalCompetitors": 79,
+      "groupRanks": [
+        {
+          "group": "U8组",
+          "rank": 3,
+          "total": 29
+        }
+      ],
+      "medals": [
+        {
+          "scope": "group",
+          "group": "U8组",
+          "rank": 3,
+          "basis": "初赛"
+        }
+      ],
+      "official": "https://www.cubingsport.com/comps/grades?id=230"
+    },
+    {
+      "id": "cca-v1-230-2-r1",
+      "source": "CCA",
+      "platform": "中国魔方官网",
+      "competition": "2026CCA合肥冬季魔方赛",
+      "city": "合肥",
+      "country": "CN",
+      "date": "2026-12-26",
+      "event": "222",
+      "eventName": "二阶",
+      "round": "决赛",
+      "format": "Ao5",
+      "attempts": [
+        607,
+        894,
+        500,
+        693,
+        2062
+      ],
+      "best": 500,
+      "average": 731,
+      "position": 27,
+      "totalCompetitors": 51,
+      "groupRanks": [
+        {
+          "group": "U8组",
+          "rank": 7,
+          "total": 21
+        }
+      ],
+      "medals": [],
+      "official": "https://www.cubingsport.com/comps/grades?id=230"
+    },
+    {
+      "id": "cca-v1-230-13-r1",
+      "source": "CCA",
+      "platform": "中国魔方官网",
+      "competition": "2026CCA合肥冬季魔方赛",
+      "city": "合肥",
+      "country": "CN",
+      "date": "2026-12-26",
+      "event": "maple",
+      "eventName": "枫叶",
+      "round": "决赛",
+      "format": "Ao5",
+      "attempts": [
+        174,
+        164,
+        200,
+        303,
+        180
+      ],
+      "best": 164,
+      "average": 185,
+      "position": 1,
+      "totalCompetitors": 30,
+      "groupRanks": [
+        {
+          "group": "U8组",
+          "rank": 1,
+          "total": 13
+        }
+      ],
+      "medals": [
+        {
+          "scope": "open",
+          "group": "公开组",
+          "rank": 1,
+          "basis": "决赛"
+        },
+        {
+          "scope": "group",
+          "group": "U8组",
+          "rank": 1,
+          "basis": "决赛"
+        }
+      ],
+      "official": "https://www.cubingsport.com/comps/grades?id=230"
+    },
     {
       "id": "cca-v1-225-1003-r1",
       "source": "CCA",
@@ -2148,6 +2373,14 @@
     "lastCheckMode": "event-day-roster-hit",
     "competitions": [
       {
+        "id": "230",
+        "name": "2026CCA合肥冬季魔方赛",
+        "date": "2026-12-26",
+        "endDate": "2026-12-26",
+        "compStatus": 3,
+        "finalized": false
+      },
+      {
         "id": "225",
         "name": "2026CCA冬至智能魔方赛",
         "date": "2026-12-19",
@@ -2376,7 +2609,7 @@
         }
       ]
     },
-    "message": "已归档 12 场共 42 条 CCA 记录（11 场已定稿走缓存；每月首日拉赛程，赛事当日按名单抓取）。"
+    "message": "已归档 13 场共 48 条 CCA 记录（11 场已定稿走缓存；每月首日拉赛程，赛事当日按名单抓取）。"
   },
   "onecube": {
     "status": "published",
