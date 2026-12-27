@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-26T14:06:34.070Z",
+  "checkedAt": "2026-12-27T14:10:22.364Z",
   "profile": {
     "name": "陈奕锦",
     "englishName": "ChenYJ",
@@ -11,6 +11,226 @@
     "wcaProfile": "https://www.worldcubeassociation.org/persons/2025CHEY24"
   },
   "records": [
+    {
+      "id": "cca-v1-235-8-r1",
+      "source": "CCA",
+      "platform": "中国魔方官网",
+      "competition": "2026CCA长沙冬季魔方赛",
+      "city": "长沙",
+      "country": "CN",
+      "date": "2026-12-27",
+      "event": "pyram",
+      "eventName": "金字塔",
+      "round": "决赛",
+      "format": "Ao5",
+      "attempts": [
+        381,
+        442,
+        431,
+        493,
+        324
+      ],
+      "best": 324,
+      "average": 418,
+      "position": 2,
+      "totalCompetitors": 19,
+      "medals": [
+        {
+          "scope": "open",
+          "group": "公开组",
+          "rank": 2,
+          "basis": "决赛"
+        }
+      ],
+      "official": "https://www.cubingsport.com/comps/grades?id=235"
+    },
+    {
+      "id": "cca-v1-235-63-r1",
+      "source": "CCA",
+      "platform": "中国魔方官网",
+      "competition": "2026CCA长沙冬季魔方赛",
+      "city": "长沙",
+      "country": "CN",
+      "date": "2026-12-27",
+      "event": "cca_63",
+      "eventName": "智能三阶",
+      "round": "决赛",
+      "format": "Ao5",
+      "attempts": [
+        760,
+        1035,
+        886,
+        900,
+        951
+      ],
+      "best": 760,
+      "average": 912,
+      "position": 5,
+      "totalCompetitors": 72,
+      "medals": [],
+      "singleMark": "CR",
+      "averageMark": "CR",
+      "official": "https://www.cubingsport.com/comps/grades?id=235"
+    },
+    {
+      "id": "cca-v1-235-3-r3",
+      "source": "CCA",
+      "platform": "中国魔方官网",
+      "competition": "2026CCA长沙冬季魔方赛",
+      "city": "长沙",
+      "country": "CN",
+      "date": "2026-12-27",
+      "event": "333",
+      "eventName": "三阶",
+      "round": "决赛",
+      "format": "Bo12",
+      "attempts": [
+        1013,
+        949,
+        1013,
+        1071,
+        1173
+      ],
+      "best": 949,
+      "average": null,
+      "position": 10,
+      "totalCompetitors": 12,
+      "medals": [],
+      "official": "https://www.cubingsport.com/comps/grades?id=235"
+    },
+    {
+      "id": "cca-v1-235-3-r2",
+      "source": "CCA",
+      "platform": "中国魔方官网",
+      "competition": "2026CCA长沙冬季魔方赛",
+      "city": "长沙",
+      "country": "CN",
+      "date": "2026-12-27",
+      "event": "333",
+      "eventName": "三阶",
+      "round": "复赛",
+      "format": "Ao5",
+      "attempts": [
+        1086,
+        1291,
+        983,
+        822,
+        918
+      ],
+      "best": 822,
+      "average": 996,
+      "position": 8,
+      "totalCompetitors": 59,
+      "medals": [],
+      "official": "https://www.cubingsport.com/comps/grades?id=235"
+    },
+    {
+      "id": "cca-v1-235-3-r1",
+      "source": "CCA",
+      "platform": "中国魔方官网",
+      "competition": "2026CCA长沙冬季魔方赛",
+      "city": "长沙",
+      "country": "CN",
+      "date": "2026-12-27",
+      "event": "333",
+      "eventName": "三阶",
+      "round": "初赛",
+      "format": "Ao5",
+      "attempts": [
+        1068,
+        1038,
+        1041,
+        987,
+        966
+      ],
+      "best": 966,
+      "average": 1022,
+      "position": 10,
+      "totalCompetitors": 129,
+      "groupRanks": [
+        {
+          "group": "U8组",
+          "rank": 2,
+          "total": 13
+        }
+      ],
+      "medals": [
+        {
+          "scope": "group",
+          "group": "U8组",
+          "rank": 2,
+          "basis": "初赛"
+        }
+      ],
+      "official": "https://www.cubingsport.com/comps/grades?id=235"
+    },
+    {
+      "id": "cca-v1-235-22-r1",
+      "source": "CCA",
+      "platform": "中国魔方官网",
+      "competition": "2026CCA长沙冬季魔方赛",
+      "city": "长沙",
+      "country": "CN",
+      "date": "2026-12-27",
+      "event": "duet",
+      "eventName": "二重奏",
+      "round": "决赛",
+      "format": "Ao5",
+      "attempts": [
+        107,
+        171,
+        90,
+        218,
+        109
+      ],
+      "best": 90,
+      "average": 129,
+      "position": 2,
+      "totalCompetitors": 26,
+      "medals": [
+        {
+          "scope": "open",
+          "group": "公开组",
+          "rank": 2,
+          "basis": "决赛"
+        }
+      ],
+      "averageMark": "PR",
+      "official": "https://www.cubingsport.com/comps/grades?id=235"
+    },
+    {
+      "id": "cca-v1-235-13-r1",
+      "source": "CCA",
+      "platform": "中国魔方官网",
+      "competition": "2026CCA长沙冬季魔方赛",
+      "city": "长沙",
+      "country": "CN",
+      "date": "2026-12-27",
+      "event": "maple",
+      "eventName": "枫叶",
+      "round": "决赛",
+      "format": "Ao5",
+      "attempts": [
+        334,
+        165,
+        143,
+        240,
+        105
+      ],
+      "best": 105,
+      "average": 183,
+      "position": 1,
+      "totalCompetitors": 18,
+      "medals": [
+        {
+          "scope": "open",
+          "group": "公开组",
+          "rank": 1,
+          "basis": "决赛"
+        }
+      ],
+      "official": "https://www.cubingsport.com/comps/grades?id=235"
+    },
     {
       "id": "cca-v1-230-9-r1",
       "source": "CCA",
@@ -2373,6 +2593,14 @@
     "lastCheckMode": "event-day-roster-hit",
     "competitions": [
       {
+        "id": "235",
+        "name": "2026CCA长沙冬季魔方赛",
+        "date": "2026-12-27",
+        "endDate": "2026-12-27",
+        "compStatus": 3,
+        "finalized": false
+      },
+      {
         "id": "230",
         "name": "2026CCA合肥冬季魔方赛",
         "date": "2026-12-26",
@@ -2609,7 +2837,7 @@
         }
       ]
     },
-    "message": "已归档 13 场共 48 条 CCA 记录（11 场已定稿走缓存；每月首日拉赛程，赛事当日按名单抓取）。"
+    "message": "已归档 14 场共 55 条 CCA 记录（11 场已定稿走缓存；每月首日拉赛程，赛事当日按名单抓取）。"
   },
   "onecube": {
     "status": "published",
