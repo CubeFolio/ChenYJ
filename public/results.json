@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-27T14:10:22.364Z",
+  "checkedAt": "2026-12-28T14:27:42.693Z",
   "profile": {
     "name": "陈奕锦",
     "englishName": "ChenYJ",
@@ -2597,24 +2597,24 @@
         "name": "2026CCA长沙冬季魔方赛",
         "date": "2026-12-27",
         "endDate": "2026-12-27",
-        "compStatus": 3,
-        "finalized": false
+        "compStatus": 4,
+        "finalized": true
       },
       {
         "id": "230",
         "name": "2026CCA合肥冬季魔方赛",
         "date": "2026-12-26",
         "endDate": "2026-12-26",
-        "compStatus": 3,
-        "finalized": false
+        "compStatus": 4,
+        "finalized": true
       },
       {
         "id": "225",
         "name": "2026CCA冬至智能魔方赛",
         "date": "2026-12-19",
         "endDate": "2026-12-20",
-        "compStatus": 3,
-        "finalized": false
+        "compStatus": 4,
+        "finalized": true
       },
       {
         "id": "194",
@@ -2837,7 +2837,7 @@
         }
       ]
     },
-    "message": "已归档 14 场共 55 条 CCA 记录（11 场已定稿走缓存；每月首日拉赛程，赛事当日按名单抓取）。"
+    "message": "已归档 14 场共 55 条 CCA 记录（14 场已定稿走缓存；每月首日拉赛程，赛事当日按名单抓取）。"
   },
   "onecube": {
     "status": "published",
