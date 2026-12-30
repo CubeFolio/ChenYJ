@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-29T20:56:06.550Z",
+  "checkedAt": "2026-12-30T20:24:35.963Z",
   "profile": {
     "name": "陈奕锦",
     "englishName": "ChenYJ",
@@ -2970,10 +2970,6 @@
     {
       "type": "warn",
       "message": "CCS 赛事 8710100000000000306 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000306/results"
-    },
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000216 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000216/results"
     },
     {
       "type": "warn",
